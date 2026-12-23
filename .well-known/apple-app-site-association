@@ -15,6 +15,20 @@
             "/": "/parolix/sfida*"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "MM2PSKH2R5.app.noodlecats.lucian"
+        ],
+        "appID": "MM2PSKH2R5.app.noodlecats.lucian",
+        "paths": [
+          "/NoodleCats/challenge*"
+        ],
+        "components": [
+          {
+            "/": "/NoodleCats/challenge*"
+          }
+        ]
       }
     ]
   }
