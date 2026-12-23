@@ -29,6 +29,20 @@
             "/": "/NoodleCats/challenge*"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "MM2PSKH2R5.app.sewmanywords.lucian"
+        ],
+        "appID": "MM2PSKH2R5.app.sewmanywords.lucian",
+        "paths": [
+          "/SewManyWords/play/*"
+        ],
+        "components": [
+          {
+            "/": "/SewManyWords/play/*"
+          }
+        ]
       }
     ]
   }
